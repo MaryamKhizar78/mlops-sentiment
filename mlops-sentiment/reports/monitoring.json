@@ -1,0 +1,11 @@
+{
+  "requests": 52,
+  "error_rate": 0.077,
+  "p95_latency_ms": 1.4,
+  "oov_normal": 0.0,
+  "oov_drifted": 1.0,
+  "alerts": [
+    "HIGH_ERROR_RATE",
+    "INPUT_DRIFT"
+  ]
+}

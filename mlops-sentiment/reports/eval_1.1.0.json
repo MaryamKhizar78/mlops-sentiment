@@ -1,0 +1,32 @@
+{
+  "version": "1.1.0",
+  "params": {
+    "ngram_max": 2,
+    "C": 10.0,
+    "train_rows": 120,
+    "flip_labels": false
+  },
+  "cases": 26,
+  "golden_hash": "ccf18caa1cba",
+  "metrics": {
+    "accuracy": 0.9231,
+    "macro_f1": 0.9231
+  },
+  "thresholds": {
+    "accuracy": 0.8,
+    "macro_f1": 0.8
+  },
+  "gate": "PASS",
+  "errors": [
+    {
+      "text": "not good at all",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "not bad at all",
+      "expected": "positive",
+      "got": "negative"
+    }
+  ]
+}

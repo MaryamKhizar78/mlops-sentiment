@@ -1,0 +1,9 @@
+gate 1.1.0: PASS {'accuracy': 0.9231, 'macro_f1': 0.9231}
+deployed 1.1.0
+smoke test on 1.1.0: PASS
+gate 1.2.0: BLOCKED {'accuracy': 0.0769, 'macro_f1': 0.0769}
+INCIDENT SIMULATION: forcing 1.2.0 live, bypassing the gate
+smoke test on 1.2.0: FAIL
+rolled back to 1.1.0
+smoke test on 1.1.0: PASS
+recovery confirmed

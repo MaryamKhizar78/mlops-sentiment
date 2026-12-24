@@ -1,0 +1,142 @@
+{
+  "version": "1.2.0",
+  "params": {
+    "ngram_max": 1,
+    "C": 1.0,
+    "train_rows": 120,
+    "flip_labels": true
+  },
+  "cases": 26,
+  "golden_hash": "ccf18caa1cba",
+  "metrics": {
+    "accuracy": 0.0769,
+    "macro_f1": 0.0769
+  },
+  "thresholds": {
+    "accuracy": 0.8,
+    "macro_f1": 0.8
+  },
+  "gate": "BLOCKED",
+  "errors": [
+    {
+      "text": "great phone",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "the delivery was fast",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "i love this app",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "excellent support team",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "very helpful staff",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "amazing quality",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "the course was wonderful",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "nice design and good price",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "perfect fit",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "i am happy with it",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "fantastic lecture",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "good battery life",
+      "expected": "positive",
+      "got": "negative"
+    },
+    {
+      "text": "terrible phone",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "the delivery was slow",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "i hate this app",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "awful support team",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "the screen arrived broken",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "poor quality",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "the course was disappointing",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "bad design and horrible price",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "useless manual",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "i am angry about it",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "worst lecture",
+      "expected": "negative",
+      "got": "positive"
+    },
+    {
+      "text": "the battery is bad",
+      "expected": "negative",
+      "got": "positive"
+    }
+  ]
+}
